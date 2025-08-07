@@ -1,0 +1,4 @@
+<Img><ImageHere></Img> what are the interactions between hands and objects in the image?
+<Img><ImageHere></Img> Take a look at this image and describe what you notice.
+<Img><ImageHere></Img> Please provide a detailed description of the picture.
+<Img><ImageHere></Img> Could you describe the contents of this image for me?
